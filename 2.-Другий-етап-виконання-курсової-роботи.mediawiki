@@ -49,12 +49,16 @@ API, яким я користуюся повертає дані у HTML форм
 urllib.request.urlopen() - відкриває URL-адресу, яка може бути або рядком, або об'єктом Request.
 
 Приклад використання бібліотеки:
-<code>
->>> import urllib.request
->>> html = urllib.request.urlopen('https://arstechnica.com').read()
->>> print(html)
-b'<!DOCTYPE html>\n<html lang="en-us">\n<head>\n<title>Ars Technica</title>\n …
-</code>
+
+<nowiki>››› import urllib.request </nowiki>
+
+<nowiki>››› html = urllib.request.urlopen('https://arstechnica.com').read()</nowiki>
+
+<nowiki>››› print(html)</nowiki>
+
+<nowiki>b'<!DOCTYPE html>\n<html lang=″en-us″>\n<head>\n<title>Ars Technica</title>\n … </nowiki>
+
+
 
 ;2. lxml.html
 lxml це швидка і гнучка бібліотека для обробки розмітки XML і HTML на Python.
@@ -65,25 +69,38 @@ lxml.html.document_fromstring() - hозбирає документ з даної
 os.path.isfile() - поверне True, якщо існує файл, з даною назвою або шляхом. 
 
 Приклад використання бібліотеки:
-<pre> 
->>> import os
->>> os.path.isfile('/tmp/foobar')
-False 
-</pre>
+
+<nowiki>
+
+››› import os 
+
+››› os.path.isfile(′filename′)
+
+False
+
+</nowiki>
+
+
 
 ;4. hashlib
 Цей модуль реалізує загальні алгоритми безпечного кодування повідомлень.
 hashlib.md5() – повертає закодований рядок алгоритмом md5.
 
 Приклад використання бібліотеки:
-<pre>
->>> import hashlib
->>> m = hashlib.md5()
->>> m.update("abc".encode('utf-8'))
->>> h = m.hexdigest()
->>> print(h)
+<nowiki>
+
+››› import hashlib
+
+››› m = hashlib.md5()
+
+››› m.update(″abc″.encode(′utf–8′))
+
+››› h = m.hexdigest()
+
+››› print(h)
+
 900150983cd24fb0d6963f7d28e17f72
-</pre>
+</nowiki>
 
 ;5. requests
 Стандартна бібліотека Python, яка має ряд готових модулів по роботі з HTTP.
@@ -91,14 +108,23 @@ requests.get() – посилає запит get за посиланням та 
 requests.put() - посилає запит put за посиланням та отримує веб-сторінку.
 
 Приклад використання бібліотеки:
-<pre>
->>> import requests
->>> payload = {'key1': 'value1', 'key2': ['value2', 'value3']}
->>> r = requests.get('https://httpbin.org/get', params=payload)
->>> print(r.url)
+<nowiki>
+
+››› import requests
+
+››› payload = {′key1′: ′value1′, ′key2′: [′value2′, ′value3′]}
+
+››› r = requests.get(′https://httpbin.org/get′, params=payload)
+
+››› print(r.url)
+
 https://httpbin.org/get?key1=value1&key2=value2&key2=value3
->>> r = requests.put('https://httpbin.org/put', data = {'key':'value'})
->>> print(r.text)
-{ "args": {},  "data": "", "files": {}, "form": { "key": "value" }, "headers": { "Accept": "*/*", …
-</pre>
+
+››› r = requests.put(′https://httpbin.org/put′, data = {′key′:′value′})
+
+››› print(r.text)
+
+{ ″args″: {},  ″data″: ″″, ″files″: {}, ″form″: { ″key″: ″value″ }, ″headers″: { ″Accept″: ″∗/∗″, ...
+
+</nowiki>
 

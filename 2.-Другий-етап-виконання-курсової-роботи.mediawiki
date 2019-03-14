@@ -49,12 +49,12 @@ API, яким я користуюся повертає дані у HTML форм
 urllib.request.urlopen() - відкриває URL-адресу, яка може бути або рядком, або об'єктом Request.
 
 Приклад використання бібліотеки:
-<pre>
+<code>
 >>> import urllib.request
 >>> html = urllib.request.urlopen('https://arstechnica.com').read()
 >>> print(html)
 b'<!DOCTYPE html>\n<html lang="en-us">\n<head>\n<title>Ars Technica</title>\n …
-</pre>
+</code>
 
 ;2. lxml.html
 lxml це швидка і гнучка бібліотека для обробки розмітки XML і HTML на Python.

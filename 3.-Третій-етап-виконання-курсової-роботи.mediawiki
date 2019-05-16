@@ -60,5 +60,5 @@ __TOC__
 
 ==Діаграми класів==
 =====Клас Array=====
-[[Image:'https://github.com/sophiakravchuk/geneanalysis_project/blob/master/Images/Array.jpg']]
+[[File:Array.jpg|link=https://github.com/sophiakravchuk/geneanalysis_project/blob/master/Images/Array.jpg]]
 <img src='https://www.pinterest.com/pin/318629742387337933/'>

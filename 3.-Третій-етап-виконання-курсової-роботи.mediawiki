@@ -61,4 +61,13 @@ __TOC__
 ==Діаграми класів==
 =====Клас Array=====
 [[https://github.com/sophiakravchuk/geneanalysis_project/blob/master/Images/Array.jpg]]
-<img src='https://www.pinterest.com/pin/318629742387337933/'>
+
+=====Клас DynamicArray=====
+[[https://github.com/sophiakravchuk/geneanalysis_project/blob/master/Images/DynamicArray.jpg]]
+
+=====Клас GeneFasta=====
+[[https://github.com/sophiakravchuk/geneanalysis_project/blob/master/Images/GeneFasta.jpg]]
+
+=====Клас ComUser=====
+[[https://github.com/sophiakravchuk/geneanalysis_project/blob/master/Images/ComUser.jpg]]
+

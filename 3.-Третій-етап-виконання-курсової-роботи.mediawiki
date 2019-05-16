@@ -60,4 +60,4 @@ __TOC__
 
 ==Діаграми класів==
 =====Клас Array=====
-<img src='https://www.pinterest.com/pin/318629742387337948/'>
+<img src='https://www.pinterest.com/pin/318629742387337933/'>
